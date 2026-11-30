@@ -1,6 +1,6 @@
 paho-mqtt==2.2.0
 black==26.10.1
-coverage==7.17.5
+coverage==7.18.0
 python-semantic-release==10.7.0
 packaging==26.4
 wheel==0.48.0
